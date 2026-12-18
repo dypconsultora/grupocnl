@@ -207,9 +207,9 @@ a.topbar__item:hover { text-decoration: underline; text-underline-offset: 3px; }
 .contact__grid { position: relative; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: clamp(32px, 5vw, 72px); align-items: start; margin-top: clamp(48px, 6vw, 80px); }
 .contact__info { display: grid; gap: 26px; justify-items: start; }
 .data { display: grid; gap: 4px; width: 100%; }
-.data li { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(0, 0, 40, 0.18); color: var(--navy); }
+.data li { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.35); color: var(--white); }
 .data__ic { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 12px; background: var(--navy); color: var(--orange); font-size: 20px; }
-.data small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.75; }
+.data small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.9; }
 .data strong { font-family: var(--f-display); font-weight: 400; font-size: clamp(22px, 2vw, 27px); line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase; word-break: break-word; }
 .data a:hover strong { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
 
