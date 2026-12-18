@@ -146,12 +146,8 @@ a.topbar__item:hover { text-decoration: underline; text-underline-offset: 3px; }
 .hcard:hover .hcard__n, .hcard:hover .hcard__d { color: var(--navy); }
 .hcard:hover .i { transform: translate(3px, -3px); }
 
-/* ---------- Cinta ---------- */
-.marquee { background: var(--orange); color: var(--navy); overflow: hidden; padding: 16px 0; }
-.marquee__track { display: flex; align-items: center; gap: 34px; width: max-content; animation: marquee 38s linear infinite; }
-.marquee span { font-family: var(--f-display); font-size: clamp(24px, 2.6vw, 36px); line-height: 1; letter-spacing: 0.03em; text-transform: uppercase; white-space: nowrap; }
-.marquee i { width: 10px; height: 10px; background: var(--navy); transform: rotate(45deg); flex: none; }
-@keyframes marquee { to { transform: translateX(calc(-50% - 17px)); } }
+.sl-mask { padding-top: 0.14em; margin-top: -0.14em; }
+.pill-card, .board { will-change: transform; }
 
 /* ---------- Secciones ---------- */
 .sec { position: relative; padding-block: clamp(80px, 10vw, 148px); }
@@ -297,6 +293,6 @@ a.topbar__item:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .marquee__track, .wa-float::after { animation: none; }
+  .wa-float::after { animation: none; }
   * { transition-duration: 0.01ms !important; }
 }
