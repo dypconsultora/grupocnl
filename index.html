@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=4">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
@@ -68,6 +68,7 @@
       <a href="#tableros"><small>05</small>Tableros</a>
       <a href="#contacto"><small>06</small>Contacto</a>
       <a class="btn btn--orange" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20solicito%20informaci%C3%B3n%20sobre%20%3A" target="_blank" rel="noopener"><span>Pedir presupuesto</span><svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--blue btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20con%20Grupo%20CNL." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
     </div>
   </header>
 
@@ -90,7 +91,7 @@
           <p class="hero__lead" data-hero>Para proyectos, ejecución de obras, supervisión y mantenimiento.</p>
           <div class="hero__ctas" data-hero>
             <a class="btn btn--orange btn--lg" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20solicito%20informaci%C3%B3n%20sobre%20%3A" target="_blank" rel="noopener"><span>Pedir presupuesto</span><svg class="i"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn--ghost btn--lg" href="#servicios"><span>Ver servicios</span><svg class="i"><use href="#i-down"/></svg></a>
+            <a class="btn btn--ghost btn--lg btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20con%20Grupo%20CNL." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
           </div>
         </div>
 
@@ -159,7 +160,10 @@
           <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__dot"></span>02 — Servicios</p>
           <h2 class="h2 h2--light" data-reveal>Ingeniería: básica, detalle y <em>conforme a obra</em></h2>
           <p class="lead lead--light" data-reveal>Recopilación y análisis de la información para generar la ingeniería según la necesidad y lineamientos del cliente. Esta contendrá toda la documentación necesaria para poner en marcha una instalación, renovar una ya existente o crear una nueva solución desde cero.</p>
-          <a class="btn btn--orange" href="#contacto" data-reveal><span>Consultar por ingeniería</span><svg class="i"><use href="#i-arrow"/></svg></a>
+          <div class="cta-row" data-reveal>
+            <a class="btn btn--orange btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20por%20un%20proyecto%20de%20ingenier%C3%ADa%20el%C3%A9ctrica." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
+            <a class="btn btn--ghost" href="#contacto"><span>Consultar por ingeniería</span><svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
         </div>
         <ol class="spec">
           <li><span>01</span>Especificaciones técnicas</li>
@@ -204,6 +208,25 @@
             <li><svg class="i"><use href="#i-check"/></svg>Mantenimiento predictivo y correctivo de instalaciones eléctricas en baja y media tensión.</li>
             <li><svg class="i"><use href="#i-check"/></svg>Automatización industrial.</li>
           </ul>
+          <div class="cta-row" data-reveal>
+            <a class="btn btn--blue btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20por%20la%20ejecuci%C3%B3n%20o%20supervisi%C3%B3n%20de%20una%20obra%20el%C3%A9ctrica." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REUNIÓN -->
+    <section class="meet" id="reunion">
+      <div class="meet__grid" aria-hidden="true"></div>
+      <div class="wrap meet__in">
+        <div class="meet__copy">
+          <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__dot"></span>Reuniones</p>
+          <h2 class="h2 h2--light" data-reveal>Coordinemos una <em>reunión</em></h2>
+          <p class="lead lead--light" data-reveal>Nos reunimos para conocer tu proyecto y brindarte un asesoramiento a la medida de tu empresa.</p>
+        </div>
+        <div class="meet__cta" data-reveal>
+          <a class="btn btn--orange btn--lg btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20con%20Grupo%20CNL." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
+          <small>Se abre WhatsApp con el mensaje ya escrito.</small>
         </div>
       </div>
     </section>
@@ -221,6 +244,9 @@
             <div class="board"><span>C</span>Tableros de control con PLC’s, paneles de operación, etc.</div>
             <div class="board"><span>D</span>Tableros de comando neumático</div>
             <div class="board"><span>E</span>Junction Box</div>
+          </div>
+          <div class="cta-row" data-reveal>
+            <a class="btn btn--orange btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20por%20tableros%20el%C3%A9ctricos." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
           </div>
         </div>
         <div class="split__media">
@@ -257,7 +283,10 @@
                 <div><small>Ventas y administración</small><a href="tel:+5491130913102"><strong>(+54) 9 11-3091-3102</strong></a></div>
               </li>
             </ul>
-            <a class="btn btn--wa" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20solicito%20informaci%C3%B3n%20sobre%20%3A" target="_blank" rel="noopener" data-reveal><svg class="i"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+          <div class="cta-row" data-reveal>
+              <a class="btn btn--wa" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20solicito%20informaci%C3%B3n%20sobre%20%3A" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+            <a class="btn btn--navy btn--meet" href="https://api.whatsapp.com/send?phone=541130913102&text=Hola%2C%20quiero%20coordinar%20una%20reuni%C3%B3n%20con%20Grupo%20CNL." target="_blank" rel="noopener"><span>Agendar reunión</span><svg class="i"><use href="#i-wa"/></svg></a>
+          </div>
           </div>
 
           <form class="form" id="form" novalidate data-reveal>
@@ -306,6 +335,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-  <script src="assets/js/main.js?v=4"></script>
+  <script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
