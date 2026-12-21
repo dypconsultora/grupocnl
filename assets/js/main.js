@@ -2,12 +2,14 @@
 (function () {
   'use strict';
 
-  var WA_PHONE = '541130913102';
-  var MAIL = 'ventas@grupocnl.com.ar';
   var nav = document.getElementById('nav');
   var burger = document.getElementById('burger');
+  var form = document.getElementById('form');
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
+  if (!nav || !burger || !form) return;
+  var WA_PHONE = form.getAttribute('data-wa') || '541130913102';
+  var MAIL = form.getAttribute('data-mail') || 'ventas@grupocnl.com.ar';
 
   /* ---------- Menú mobile ---------- */
   function closeMenu() {
@@ -24,7 +26,6 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
 
   /* ---------- Formulario → WhatsApp / mail ---------- */
-  var form = document.getElementById('form');
   var msg = document.getElementById('form-msg');
 
   function readForm() {

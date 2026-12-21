@@ -1,0 +1,22 @@
+/* Ajustes para que los bloques de Elementor queden igual al diseño original */
+body.cnl-landing { margin: 0; }
+body.cnl-landing .e-con, body.cnl-landing .e-con-inner { padding: 0 !important; gap: 0 !important; max-width: none !important; }
+body.cnl-landing .elementor-widget:not(:last-child) { margin-bottom: 0; }
+/* En el sitio público las envolturas de Elementor no ocupan lugar: cada sección queda directa en la página */
+body.cnl-landing:not(.elementor-editor-active) .elementor,
+body.cnl-landing:not(.elementor-editor-active) .e-con,
+body.cnl-landing:not(.elementor-editor-active) .e-con-inner,
+body.cnl-landing:not(.elementor-editor-active) .elementor-section,
+body.cnl-landing:not(.elementor-editor-active) .elementor-container,
+body.cnl-landing:not(.elementor-editor-active) .elementor-column,
+body.cnl-landing:not(.elementor-editor-active) .elementor-widget-wrap,
+body.cnl-landing:not(.elementor-editor-active) .elementor-widget[class*="elementor-widget-cnl-"],
+body.cnl-landing:not(.elementor-editor-active) .elementor-widget[class*="elementor-widget-cnl-"] > .elementor-widget-container { display: contents; }
+/* Elementos del tema o de otros plugins que no van en la portada */
+body.cnl-landing .joinchat, body.cnl-landing .scrollToTop, body.cnl-landing .wd-close-side, body.cnl-landing .mobile-nav,
+body.cnl-landing .cart-widget-side, body.cnl-landing .wd-toolbar, body.cnl-landing .wd-cookies-popup, body.cnl-landing .wd-search-full-screen,
+body.cnl-landing .login-form-side, body.cnl-landing .pswp, body.cnl-landing .wd-popup, body.cnl-landing .wd-sticky-social { display: none !important; }
+/* Elementor quita la sombra de todos los enlaces: se repone en los botones */
+body.cnl-landing a.btn--orange { box-shadow: 0 14px 34px -14px rgba(243, 136, 0, 0.7); }
+body.cnl-landing a.btn--ghost { box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.3); }
+body.cnl-landing a.wa-float { box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.55); }
